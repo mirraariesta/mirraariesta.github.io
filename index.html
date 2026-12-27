@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mirra Ariesta, Senior Product Manager connecting business, technology and product execution.">
+<title>Mirra Ariesta, Senior Product Manager</title>
+<link rel="canonical" href="https://mirraariesta.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mirraariesta.github.io/">
+<meta property="og:title" content="Mirra Ariesta, Senior Product Manager">
+<meta property="og:description" content="I build revenue products by turning manual, messy operations into clear system rules.">
+<meta property="og:image" content="https://mirraariesta.github.io/photo.png">
+<link rel="icon" type="image/png" href="photo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(84% 0.012 245); --color-paper-2: oklch(81% 0.012 245); --color-paper-3: oklch(77% 0.012 245);
+  --container: 1200px; --text-body: 1.1875rem; --text-lead-r: clamp(1.375rem, 1vw + 1rem, 1.625rem);
+  --color-paper: oklch(99% 0.003 263); --color-paper-2: oklch(95.5% 0.014 263); --color-paper-3: oklch(92% 0.02 263);
+  --color-ink: oklch(20% 0.025 263); --color-ink-2: oklch(28% 0.025 263); --color-muted: oklch(42% 0.02 263); --color-rule: oklch(86% 0.015 263);
+  --color-accent: oklch(47% 0.198 263.5); --color-accent-2: oklch(39% 0.17 263.5); --color-focus: oklch(47% 0.198 263.5); --link-line: var(--color-accent);
+  --btn-edge: var(--color-ink); --btn-tint: var(--color-paper-2); --btn-fill: var(--color-accent); --btn-fill-2: var(--color-accent-2); --btn-type: var(--color-accent-ink); --color-accent-ink: oklch(99% 0.003 263);
+  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif; --font-display: var(--font-body);
+  --radius-card: 8px; --tracking-display: -0.02em; --display-weight: 700;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+html { scroll-padding-top: var(--space-xl); }
+body { font-size: var(--text-body); line-height: 1.6; }
+p, li, dd { max-width: 62ch; }
+.lead { font-size: var(--text-lead-r); line-height: 1.5; max-width: 46ch; }
+.face { clip-path: circle(47.2%); transform: scale(1.05); }
+.skip { position: absolute; left: 16px; top: -96px; z-index: var(--z-toast); padding: var(--space-sm) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border: 2px solid var(--btn-edge); border-radius: var(--radius-card); background: transparent; color: var(--btn-edge); font-weight: 600; font-size: 1.0625rem; text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out); }
+.btn:hover { background: var(--btn-tint); }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--btn-fill); border-color: var(--btn-fill); color: var(--btn-type); }
+.btn--primary:hover { background: var(--btn-fill-2); border-color: var(--btn-fill-2); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.nb { white-space: nowrap; }
+main a:not(.btn) { text-decoration-color: var(--link-line); text-decoration-thickness: 2px; }
+main a:not(.btn):hover { text-decoration-thickness: 3px; }
+main a:not(.btn):active { color: var(--color-accent); }
+strong { font-weight: 700; }
+summary { display: inline-block; padding-block: var(--space-sm); font-weight: 600; color: var(--color-accent); cursor: pointer; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { text-decoration-thickness: 3px; }
+summary:active { color: var(--color-ink); }
+details ul { margin: var(--space-xs) 0 var(--space-md); padding-left: 1.2em; }
+details li + li { margin-top: var(--space-xs); }
+.jobs, .awards ul { list-style: none; margin: 0; padding: 0; }
+.when, .co { color: var(--color-muted); }
+.uses, .reach { margin: 0; }
+dd { margin: 0; }
+dt { font-weight: 700; }
+
+.frame { display: grid; grid-template-columns: 240px minmax(0, 720px); column-gap: var(--space-3xl); justify-content: center; }
+.side { position: sticky; top: 0; align-self: start; height: 100dvh; padding-block: var(--space-2xl) var(--space-xl); display: flex; flex-direction: column; gap: var(--space-lg); }
+.side .face { width: 152px; }
+.name { font-weight: 700; font-size: 1.5rem; line-height: 1.2; }
+.role { color: var(--color-muted); font-size: 1.0625rem; }
+.side nav { display: grid; border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); }
+.side nav a { padding-block: var(--space-xs); font-size: 1.0625rem; font-weight: 600; text-decoration-line: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; }
+.side nav a:hover { text-decoration-color: var(--color-accent); }
+.side nav a:active { color: var(--color-accent); }
+section { padding-top: var(--section-gap-s); }
+section > p + *, section > h2 + p { margin-top: var(--space-md); }
+.hero { padding-top: 60px; }
+.hero h1 { font-size: clamp(2.75rem, 5.4vw, 4.5rem); line-height: 1.04; max-width: 15ch; }
+.hero .lead { margin-top: var(--space-lg); }
+.hero .actions, #contact .actions { margin-top: var(--space-lg); }
+h2 { font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1.15; }
+h3 { font-size: 1.4375rem; line-height: 1.3; }
+.case { padding-block: var(--space-xl) var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.case:first-of-type { margin-top: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.fig { font-weight: 700; font-size: clamp(3rem, 6vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; color: var(--color-accent); }
+section > p.fig { margin-top: var(--space-xl); }
+.figcap { margin-top: var(--space-xs); color: var(--color-muted); }
+.case h3 { margin-block: var(--space-lg) var(--space-sm); }
+.case h3 ~ p { margin-bottom: var(--space-sm); }
+.uses, .rules, .ideas, .jobs { margin-top: var(--space-xl); }
+.uses > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-md); border-top: 1px solid var(--color-rule); }
+.rules > div + div, .ideas > div + div { margin-top: var(--space-lg); }
+.rules p, .ideas p { margin-top: var(--space-2xs); }
+.jobs > li { max-width: none; padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.jobs .co { margin-bottom: var(--space-xs); }
+.awards { padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.awards h3 { margin-bottom: var(--space-xs); }
+.reach { margin-block: var(--space-xl) var(--space-3xl); }
+.reach > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-sm); border-top: 1px solid var(--color-rule); }
+@media (max-width: 60rem) {
+  .frame { grid-template-columns: minmax(0, 720px); }
+  .side { position: static; height: auto; padding-block: var(--space-lg) 0; display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: center; gap: var(--space-md); }
+  .side .face { width: 72px; }
+  .side nav { grid-column: 1 / -1; display: flex; flex-wrap: wrap; column-gap: var(--space-lg); }
+  .side nav a { min-height: 44px; }
+  .hero { padding-top: var(--space-xl); }
+
+}
+@media (max-width: 30rem) { .uses > div { grid-template-columns: minmax(0, 1fr); gap: 0; } .reach > div { grid-template-columns: 88px minmax(0, 1fr); } .btn { width: 100%; } }
+@media print { details > * { display: block; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+<div class="container frame">
+<header class="side">
+  <img class="face" src="photo.png" width="394" height="395" alt="Portrait of Mirra Ariesta">
+  <div class="who"><p class="name">Mirra Ariesta</p><p class="role">Senior Product Manager</p></div>
+  <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#ai">AI workflow</a><a href="#thinking">How I think</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <h1>Make the complex work simply.</h1>
+    <p class="lead">I build revenue products by turning manual, messy operations into clear system rules.</p>
+    <p>10+ years in tech, from writing code to running operations to leading product, with AI in my workflow every day.</p>
+    <div class="actions"><a class="btn btn--primary" href="mailto:mirra.ariesta@gmail.com?subject=Product%20opportunity">Start a conversation</a><a class="btn" href="mirra-ariesta-resume.pdf">Download resume</a></div>
+  </section>
+  <section id="work"><h2>Four problems, and what I decided</h2>
+    <p>Results from products I own at IDN, delivered with my engineering, design, ad ops and sales teams.</p>
+    <article class="case" id="ggwp"><p class="fig">Rp2B</p><p class="figcap">monthly GMV, built from zero</p><h3>GGWP Games: from one supplier to Rp2B a month</h3><p><strong>Problem.</strong> Game top-up was resold through a single supplier. Prices were scraped manually every hour, and there was only one way to sell.</p><p><strong>What I decided.</strong> Build our own aggregator, where the system makes the buying decision instead of people.</p><details><summary>How I did it</summary><ul><li>One API on top of multiple vendors, with cheapest-price routing and automatic failover.</li><li>A master catalog of 835 product groups and 40,000+ items, so the same item can be compared across vendors.</li><li>Two new channels on the same API: white-label stores (10+ live) and API resellers, with deposit, commission, payout and reporting designed end to end.</li></ul><p class="shows"><strong>What it shows.</strong> Routing looks like a technical choice. It is really a decision about price, reliability and margin.</p></details></article><article class="case" id="ads"><p class="fig">7×</p><p class="figcap">best revenue month: Dec 2026 vs the Jan to Nov average</p><h3>IDN Ads: turning a <span class="nb">self-serve</span> funnel into revenue</h3><p><strong>Problem.</strong> SMEs were signing up, but only about 4% of the campaigns they started ever went live. Most stopped at draft or at payment.</p><p><strong>What I decided.</strong> Move the value before the friction, and give partners a reason to bring clients.</p><details><summary>How I did it</summary><ul><li>Advertisers build a campaign before logging in, so they try the product first.</li><li>A partner program for agencies and freelancers: commission for them, 15% off for their clients.</li><li>Ads written from a few bullet points and auto-fixed by the system, so an SME does not need a copywriter.</li><li>15 campaigns in 11 days, up from 1 to 2 a month, with 500+ SMEs registered.</li></ul><p class="shows"><strong>What it shows.</strong> Friction, activation and incentives have to work together. One feature alone does not grow a funnel.</p></details></article><article class="case" id="speed"><p class="fig">+45%</p><p class="figcap">ad revenue, with viewability above 75%</p><h3>Faster sites and more ad revenue, at the same time</h3><p><strong>Problem.</strong> 15K URLs across 7 publisher sites were flagged as poor on Core Web Vitals. The usual fix is to cut ads, but ads are what pay for the sites.</p><p><strong>What I decided.</strong> Trace the cause first, then change it in small, measured steps. Poor URLs went from 15K to 0.</p><details><summary>How I did it</summary><ul><li>Traced slow pages back to partner ads instead of guessing.</li><li>Piloted lazy load on one site: poor URLs fell 92.7% in 3 days.</li><li>Rolled out in 3 measured phases, so the revenue trade-off stayed contained to one partner.</li></ul><p class="shows"><strong>What it shows.</strong> Speed and revenue only look like a trade-off until you find what is causing the slowness.</p></details></article><article class="case" id="refunds"><p class="fig">80%</p><p class="figcap">of refunds traced to a price gap of about 0.5%</p><h3>A price safeguard that cost more than it saved</h3><p><strong>Problem.</strong> To protect margin, the system cancelled any order where the backup vendor cost more than the locked price. In the first four days of a new order flow, that one rule caused 80% of refunds, over a typical gap of just 0.5%. More than 80% of those buyers had not bought again within the week.</p><p><strong>What I decided.</strong> Absorb the small loss to keep the sale. White-label orders with a small price gap now retry automatically once, and the difference comes out of our margin.</p><details><summary>How I did it</summary><ul><li>I pulled the order data myself to find the cause, then sized both sides: the price gap and the sales it cancelled.</li><li>A fixed limit caps the loss per order, and anything above it is still refunded. The data confirmed that 99% of the gaps fell below it.</li><li>The rule shipped on 21 December 2026. Its effect on refunds is still being measured.</li></ul><p class="shows"><strong>What it shows.</strong> Protecting margin on each order can lose money for the business. A guardrail needs to be measured by what it blocks, not only by what it saves.</p></details></article>
+  </section>
+  <section id="ai"><h2>AI is how I work, every day</h2>
+    <p>I use it to get from idea to decision faster. The judgement, and the final check, stay with me.</p>
+    <p class="fig">3 days to 1 hour</p><p>To write the user stories for a full epic. It used to be spread between meetings over three days. Now I do it in one sitting and take it straight to the team.</p><dl class="uses"><div><dt>Prototype</dt><dd>I build clickable prototypes, so the small decisions are settled before engineering starts.</dd></div><div><dt>Analyse</dt><dd>I pull and analyse product data myself. The refund finding came from this.</dd></div><div><dt>Specify</dt><dd>I decide how the work is split. AI drafts the stories, then I check every rule and edge case.</dd></div><div><dt>Automate</dt><dd>Weekly reports, price checks and recurring partner emails run as workflows that I review.</dd></div></dl>
+  </section>
+  <section id="thinking"><h2>Four rules I work by</h2><p>Good products don’t just add features. They make better decisions repeatable.</p><div class="rules"><div><h3>Rules, not queues.</h3><p>If people keep making the same predictable decision, it belongs in the product as a rule.</p></div><div><h3>Follow the money.</h3><p>Know who earns, who pays and where the margin moves before designing a screen.</p></div><div><h3>Contain the blast radius.</h3><p>Release a risky change where a mistake is small, then scale what works.</p></div><div><h3>Find the cause, then the fix.</h3><p>The visible problem is often only the symptom. Check the data before picking a solution.</p></div></div></section>
+  <section id="experience"><h2>Experience</h2><p>Engineering taught me how systems work. Operations taught me how businesses run. Product is where I use both.</p><ol class="jobs"><li><p class="when">2022 to present</p><div><h3>Senior Product Manager, Revenue Products</h3><p class="co">IDN, digital media, ad tech and gaming</p><p>Joined to run a recipe app, then grew into owning all revenue products. I lead 3 engineering squads, a UX Researcher and a UI Designer. On the recipe app, Yummy: web MAU up 250% and complaints down 95%.</p></div></li><li><p class="when">2021 to 2022</p><div><h3>Senior Product Manager</h3><p class="co">Ternak Uang, edtech</p><p>Set the roadmap for an investment education product and improved its conversion funnel with usability studies and market research.</p></div></li><li><p class="when">2019 to 2021</p><div><h3>Business Operational Manager</h3><p class="co">Vascomm, fintech and banking</p><p>Branchless banking. Trusted with 3 more products after the first one met the CEO’s targets.</p></div></li><li><p class="when">2016 to 2019</p><div><h3>System Analyst, Project Manager, then COO</h3><p class="co">TrustMedis, health tech</p><p>Rescued 3 projects close to failing, then ran 15+ client projects at once as COO.</p></div></li><li><p class="when">2013 to 2016</p><div><h3>Web Programmer</h3><p class="co">Trust Solution</p><p>Where I learned how systems are actually built.</p></div></li></ol><div class="awards"><h3>Recognition</h3><ul><li>IDN Tech DNA Award, Above And Beyond (2022)</li><li>Timmy Award, The Motivator (2023)</li><li><a href="https://www.idn.media/blog/586/memahami-peran-product-manager%3A-membangun-kesuksesan-produk-di-era-digital" target="_blank" rel="noopener">Timmy of the Month (04/2023)</a></li></ul></div></section>
+  <section id="lab"><h2>Ideas worth testing next</h2><p>Not shipped work. These are directions I want to explore.</p><div class="ideas"><div><h3>AI workflow kit for product teams</h3><p>Can another PM pick up my setup and get the same quality?</p></div><div><h3>A pricing rule engine for partners</h3><p>Partners set their own prices, while the system guarantees nobody sells below cost.</p></div><div><h3>Recommendations from customer data</h3><p>Use the Customer Data Platform I released to suggest what to offer each user.</p></div></div></section>
+  <section id="contact"><h2>Bring me a hard problem</h2><p class="lead">I’m looking for a remote Lead or Senior Product Manager role where business, technology and product have to meet.</p><div class="actions"><a class="btn btn--primary" href="mailto:mirra.ariesta@gmail.com?subject=Product%20opportunity">Start a conversation</a></div><dl class="reach"><div><dt>Email</dt><dd><a href="mailto:mirra.ariesta@gmail.com">mirra.ariesta@gmail.com</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/ariestamirra" target="_blank" rel="noopener">ariestamirra</a></dd></div><div><dt>Based in</dt><dd>Surabaya, Indonesia</dd></div></dl></section>
+</main></div>
+</body>
+</html>
